@@ -566,6 +566,9 @@ img { max-width: 100%; display: block; }
 .footer__links { display: flex; gap: 24px; }
 .footer__links a { color: var(--text-dim); font-size: 0.85rem; transition: color 0.2s; }
 .footer__links a:hover { color: var(--white); }
+.footer__more { margin-top: 24px; color: var(--text-muted); font-size: 0.8rem; line-height: 1.9; }
+.footer__more a { color: var(--text-dim); margin-left: 14px; white-space: nowrap; transition: color 0.2s; }
+.footer__more a:hover { color: var(--white); }
 
 /* ============================================================
    SCROLL ANIMATIONS
@@ -595,4 +598,5 @@ img { max-width: 100%; display: block; }
     .engine__tags { margin: 0 auto 56px; gap: 8px; }
     .engine__tags li { padding: 6px 12px; font-size: 0.85rem; }
     .footer__inner { flex-direction: column; text-align: center; }
+    .footer__more { text-align: center; }
 }

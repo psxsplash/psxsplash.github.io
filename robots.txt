@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://psxsplash.github.io/sitemap.xml
